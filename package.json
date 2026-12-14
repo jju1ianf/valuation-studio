@@ -1,0 +1,32 @@
+{
+  "name": "valuation-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Phone-first offline study companion for Damodaran's Investment Valuation (4th ed.) and NYU Stern Spring 2025 lectures",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "import:workbook": "python3 scripts/extract_workbook.py",
+    "audit:curriculum": "npx tsx scripts/audit_curriculum.ts",
+    "test:e2e": "node e2e/verify-all.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.51.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.1"
+  }
+}

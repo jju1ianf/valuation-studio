@@ -1,0 +1,19 @@
+{
+  "name": "Valuation Studio — Investment Valuation",
+  "short_name": "Valuation",
+  "description": "Phone-first offline study companion for Damodaran's Investment Valuation (4th ed.) and NYU Stern Spring 2025 lectures.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f4ef",
+  "theme_color": "#1d4273",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

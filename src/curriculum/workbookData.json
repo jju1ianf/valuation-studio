@@ -1,0 +1,2218 @@
+{
+  "curriculumVersion": "1.0.0",
+  "workbookFileName": "damodaran-investment-valuation-schedule.xlsx",
+  "bookCitation": "Investment Valuation, 4th edition (Wiley, ISBN 978-1-394-25460-6): table of contents, verified from Wiley's product page",
+  "courseSubtitle": "Paired lectures are from Damodaran's NYU Stern MBA Valuation course, Spring 2025 (the latest full run; he did not teach in Spring 2026). The first lecture listed is linked in the cell; other links are in Notes. Estimated pomodoros assume 25-minute sessions and are approximate.",
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLUkh9m2BorqkgpNyRpP-NL3BS4yvFabXk",
+  "defaultStartDate": "2027-01-04",
+  "totalWeeks": 17,
+  "totalPomodoros": 218,
+  "phases": [
+    {
+      "id": "phase-1",
+      "number": 1,
+      "label": "1. Foundations",
+      "title": "Foundations",
+      "weekNumbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "phase-2",
+      "number": 2,
+      "label": "2. Discount rates",
+      "title": "Discount rates",
+      "weekNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "phase-3",
+      "number": 3,
+      "label": "3. Cash flows",
+      "title": "Cash flows",
+      "weekNumbers": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "phase-4",
+      "number": 4,
+      "label": "4. DCF models",
+      "title": "DCF models",
+      "weekNumbers": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "phase-5",
+      "number": 5,
+      "label": "5. Relative valuation",
+      "title": "Relative valuation",
+      "weekNumbers": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "phase-6",
+      "number": 6,
+      "label": "6. Skim and flag for revisit",
+      "title": "Skim and flag for revisit",
+      "weekNumbers": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "phase-7",
+      "number": 7,
+      "label": "7. Wrap up",
+      "title": "Wrap up",
+      "weekNumbers": [
+        17
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "phaseId": "phase-1",
+      "phaseLabel": "1. Foundations",
+      "chapterNumbers": [
+        1,
+        2
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 1, 2, 3",
+      "assignedLectures": [
+        {
+          "lectureId": "S1",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S2",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S3",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Pick the company for your running model. Set up the workbook and pull its latest annual and quarterly filings.",
+      "estimatedPomodoros": 14,
+      "workbookNotes": "Core spine. Watch Sessions 1 to 3, then read Ch 1 and 2. Other links: S2 https://youtu.be/KGXjL13owBk; S3 https://youtu.be/Hf4niCYe1R8"
+    },
+    {
+      "weekNumber": 2,
+      "phaseId": "phase-1",
+      "phaseLabel": "1. Foundations",
+      "chapterNumbers": [
+        3,
+        4
+      ],
+      "readModeSummary": "Skim Ch 3; Close Ch 4",
+      "assignedLecturesLabel": "Session 4",
+      "assignedLectures": [
+        {
+          "lectureId": "S4",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Lay out the three statements for the last three to five years. Note debt, cash, leases and share count.",
+      "estimatedPomodoros": 13,
+      "workbookNotes": "Ch 3 is an accounting refresher and is flagged for the revisit pass. Ch 4 is core spine."
+    },
+    {
+      "weekNumber": 3,
+      "phaseId": "phase-2",
+      "phaseLabel": "2. Discount rates",
+      "chapterNumbers": [
+        7
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 4 (review), 5, 6",
+      "assignedLectures": [
+        {
+          "lectureId": "S4",
+          "purpose": "Review",
+          "isReview": true
+        },
+        {
+          "lectureId": "S5",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S6",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Discount rate, part 1: pick the risk free rate and equity risk premium for your company, including country risk if relevant.",
+      "estimatedPomodoros": 14,
+      "workbookNotes": "Core spine. Use the current datasets for ERP and country risk premiums (see Resources). Other links: S5 https://youtu.be/1wyr2R471Dc; S6 https://youtu.be/ouNEMzzNQEo"
+    },
+    {
+      "weekNumber": 4,
+      "phaseId": "phase-2",
+      "phaseLabel": "2. Discount rates",
+      "chapterNumbers": [
+        8
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 7, 8",
+      "assignedLectures": [
+        {
+          "lectureId": "S7",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S8",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Discount rate, part 2: bottom up beta, cost of debt and cost of capital (WACC).",
+      "estimatedPomodoros": 15,
+      "workbookNotes": "Core spine. Ch 8 is long (about 50 pages). Other links: S8 https://youtu.be/MtsRSkV4HUg"
+    },
+    {
+      "weekNumber": 5,
+      "phaseId": "phase-3",
+      "phaseLabel": "3. Cash flows",
+      "chapterNumbers": [
+        9,
+        10
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 8 (review), 9",
+      "assignedLectures": [
+        {
+          "lectureId": "S8",
+          "purpose": "Review",
+          "isReview": true
+        },
+        {
+          "lectureId": "S9",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Cash flows: clean up earnings, adjust for leases and R&D if relevant, compute FCFF and FCFE.",
+      "estimatedPomodoros": 15,
+      "workbookNotes": "Core spine. Other links: S9 https://youtu.be/EOwEdlva1Rc"
+    },
+    {
+      "weekNumber": 6,
+      "phaseId": "phase-3",
+      "phaseLabel": "3. Cash flows",
+      "chapterNumbers": [
+        11
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 10, 11 (growth part)",
+      "assignedLectures": [
+        {
+          "lectureId": "S10",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S11",
+          "purpose": "Growth part",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Growth: historical, analyst and fundamental growth for revenue and earnings.",
+      "estimatedPomodoros": 14,
+      "workbookNotes": "Core spine. Other links: S11 https://youtu.be/so6vCWKCiXE"
+    },
+    {
+      "weekNumber": 7,
+      "phaseId": "phase-3",
+      "phaseLabel": "3. Cash flows",
+      "chapterNumbers": [
+        12,
+        13
+      ],
+      "readModeSummary": "Close Ch 12; Normal Ch 13",
+      "assignedLecturesLabel": "Sessions 11 (terminal value part), 13, 14",
+      "assignedLectures": [
+        {
+          "lectureId": "S11",
+          "purpose": "Terminal value part",
+          "isReview": false
+        },
+        {
+          "lectureId": "S13",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S14",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Terminal value: set stable growth, stable returns and the exit assumptions. Write a short story for your company and tie each part to an input.",
+      "estimatedPomodoros": 16,
+      "workbookNotes": "Ch 12 is core spine. Ch 13 gets a normal read (judgment call). Other links: S13 https://youtu.be/nmPDxY7Q3lk; S14 https://youtu.be/WEgelyAqeeA"
+    },
+    {
+      "weekNumber": 8,
+      "phaseId": "phase-4",
+      "phaseLabel": "4. DCF models",
+      "chapterNumbers": [
+        14
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Session 11 (customizing DCF models)",
+      "assignedLectures": [
+        {
+          "lectureId": "S11",
+          "purpose": "Customizing DCF models",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Build the equity-side valuation: dividend discount or FCFE model.",
+      "estimatedPomodoros": 14,
+      "workbookNotes": "Core spine."
+    },
+    {
+      "weekNumber": 9,
+      "phaseId": "phase-4",
+      "phaseLabel": "4. DCF models",
+      "chapterNumbers": [
+        15,
+        16
+      ],
+      "readModeSummary": "Close",
+      "assignedLecturesLabel": "Sessions 12, 13",
+      "assignedLectures": [
+        {
+          "lectureId": "S12",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S13",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Build the FCFF model. Bridge from operating assets to equity value per share: add cash and cross holdings, subtract debt and options.",
+      "estimatedPomodoros": 16,
+      "workbookNotes": "Core spine. End of the spine: you should have a first full DCF value per share. Other links: S13 https://youtu.be/nmPDxY7Q3lk"
+    },
+    {
+      "weekNumber": 10,
+      "phaseId": "phase-5",
+      "phaseLabel": "5. Relative valuation",
+      "chapterNumbers": [
+        17,
+        18
+      ],
+      "readModeSummary": "Normal",
+      "assignedLecturesLabel": "Sessions 17, 18",
+      "assignedLectures": [
+        {
+          "lectureId": "S17",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S18",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Multiples cross-check, part 1: earnings multiples against a peer group.",
+      "estimatedPomodoros": 13,
+      "workbookNotes": "Other links: S18 https://youtu.be/QAivDIaMVk4"
+    },
+    {
+      "weekNumber": 11,
+      "phaseId": "phase-5",
+      "phaseLabel": "5. Relative valuation",
+      "chapterNumbers": [
+        19,
+        20
+      ],
+      "readModeSummary": "Normal",
+      "assignedLecturesLabel": "Sessions 19, 20",
+      "assignedLectures": [
+        {
+          "lectureId": "S19",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S20",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Multiples cross-check, part 2: book, EBITDA and revenue multiples. Compare DCF value, multiples and market price, and write down why they differ.",
+      "estimatedPomodoros": 13,
+      "workbookNotes": "Session 19 video is the undergrad recording, per the course page. Other links: S20 https://youtu.be/oSSRcLhum1s"
+    },
+    {
+      "weekNumber": 12,
+      "phaseId": "phase-6",
+      "phaseLabel": "6. Skim and flag for revisit",
+      "chapterNumbers": [
+        5,
+        6
+      ],
+      "readModeSummary": "Skim",
+      "assignedLecturesLabel": "Sessions 2 and 3 (real options overview), 22",
+      "assignedLectures": [
+        {
+          "lectureId": "S2",
+          "purpose": "Real options overview",
+          "isReview": true
+        },
+        {
+          "lectureId": "S3",
+          "purpose": "Real options overview",
+          "isReview": true
+        },
+        {
+          "lectureId": "S22",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "No new build. Note any optionality in your company (patents, expansion, distressed equity) to revisit later.",
+      "estimatedPomodoros": 10,
+      "workbookNotes": "Option pricing and market efficiency. Flagged for the revisit pass. Other links: S3 https://youtu.be/Hf4niCYe1R8; S22 https://youtu.be/77fpOozQl-s"
+    },
+    {
+      "weekNumber": 13,
+      "phaseId": "phase-6",
+      "phaseLabel": "6. Skim and flag for revisit",
+      "chapterNumbers": [
+        21,
+        22,
+        23
+      ],
+      "readModeSummary": "Skim",
+      "assignedLecturesLabel": "Sessions 15, 16",
+      "assignedLectures": [
+        {
+          "lectureId": "S15",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S16",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "No new build. If your company loses money or is young, note the adjustments from these chapters.",
+      "estimatedPomodoros": 11,
+      "workbookNotes": "Special cases: financial firms, money-losing firms, young firms. Other links: S16 https://youtu.be/knln8-Ni9OA"
+    },
+    {
+      "weekNumber": 14,
+      "phaseId": "phase-6",
+      "phaseLabel": "6. Skim and flag for revisit",
+      "chapterNumbers": [
+        24,
+        25
+      ],
+      "readModeSummary": "Skim",
+      "assignedLecturesLabel": "Sessions 20, 21, 24, 25",
+      "assignedLectures": [
+        {
+          "lectureId": "S20",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S21",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S24",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S25",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "No new build.",
+      "estimatedPomodoros": 10,
+      "workbookNotes": "Private firms and acquisitions. Other links: S21 https://youtu.be/T0DcUKaNgzY; S24 https://youtu.be/7oUgHVSn5Y0; S25 https://youtu.be/fU7vcy0dv_w"
+    },
+    {
+      "weekNumber": 15,
+      "phaseId": "phase-6",
+      "phaseLabel": "6. Skim and flag for revisit",
+      "chapterNumbers": [
+        26,
+        27
+      ],
+      "readModeSummary": "Skim",
+      "assignedLecturesLabel": "None (no matching session)",
+      "assignedLectures": [],
+      "modelMilestone": "No new build.",
+      "estimatedPomodoros": 6,
+      "workbookNotes": "Real estate and other assets. No lecture in the MBA course."
+    },
+    {
+      "weekNumber": 16,
+      "phaseId": "phase-6",
+      "phaseLabel": "6. Skim and flag for revisit",
+      "chapterNumbers": [
+        28,
+        29,
+        30
+      ],
+      "readModeSummary": "Skim",
+      "assignedLecturesLabel": "Sessions 23, 24",
+      "assignedLectures": [
+        {
+          "lectureId": "S23",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S24",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "No new build.",
+      "estimatedPomodoros": 11,
+      "workbookNotes": "Real options and distressed equity. Flagged for the revisit pass. Other links: S24 https://youtu.be/7oUgHVSn5Y0"
+    },
+    {
+      "weekNumber": 17,
+      "phaseId": "phase-7",
+      "phaseLabel": "7. Wrap up",
+      "chapterNumbers": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "readModeSummary": "Normal Ch 31, 33, 34; Skim Ch 32",
+      "assignedLecturesLabel": "Sessions 25, 26",
+      "assignedLectures": [
+        {
+          "lectureId": "S25",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "lectureId": "S26",
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "modelMilestone": "Final review: pressure test your model with scenarios (Ch 33), list what would change value (Ch 31), and write a one-page summary of your valuation.",
+      "estimatedPomodoros": 13,
+      "workbookNotes": "Ch 32 flagged for the revisit pass. Other links: S26 https://youtu.be/dRBc9uFgD_A"
+    }
+  ],
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "Introduction to Valuation",
+      "startPage": 1,
+      "readMode": "Close",
+      "weekAssigned": 1,
+      "relatedLecturesLabel": "S1, S2",
+      "relatedLectureIds": [
+        "S1",
+        "S2"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 12,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 2,
+      "title": "Approaches to Valuation",
+      "startPage": 13,
+      "readMode": "Close",
+      "weekAssigned": 1,
+      "relatedLecturesLabel": "S2, S3",
+      "relatedLectureIds": [
+        "S2",
+        "S3"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 16,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 3,
+      "title": "Understanding Financial Statements",
+      "startPage": 29,
+      "readMode": "Skim",
+      "weekAssigned": 2,
+      "relatedLecturesLabel": "Tools #1 (optional)",
+      "relatedLectureIds": [
+        "Tools #1"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "Accounting refresher; Wall Street Prep covers this. Optional: Valuation Tools Webcast #1 (reading a 10K).",
+      "estimatedPages": 32,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 4,
+      "title": "The Basics of Risk",
+      "startPage": 61,
+      "readMode": "Close",
+      "weekAssigned": 2,
+      "relatedLecturesLabel": "S4, S7",
+      "relatedLectureIds": [
+        "S4",
+        "S7"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 30,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 5,
+      "title": "Option Pricing Theory and Models",
+      "startPage": 91,
+      "readMode": "Skim",
+      "weekAssigned": 12,
+      "relatedLecturesLabel": "S22, S23",
+      "relatedLectureIds": [
+        "S22",
+        "S23"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 22,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 6,
+      "title": "Market Efficiency: Definition, Tests, and Evidence",
+      "startPage": 113,
+      "readMode": "Skim",
+      "weekAssigned": 12,
+      "relatedLecturesLabel": "None",
+      "relatedLectureIds": [],
+      "revisitLater": true,
+      "workbookNotes": "Judgment call: not named in the skim list, but it is background theory with no matching lecture. Skim on first pass.",
+      "estimatedPages": 44,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 7,
+      "title": "Riskless Rates and Risk Premiums",
+      "startPage": 157,
+      "readMode": "Close",
+      "weekAssigned": 3,
+      "relatedLecturesLabel": "S4, S5, S6",
+      "relatedLectureIds": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 32,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 8,
+      "title": "Estimating Risk Parameters and Costs of Financing",
+      "startPage": 189,
+      "readMode": "Close",
+      "weekAssigned": 4,
+      "relatedLecturesLabel": "S7, S8",
+      "relatedLectureIds": [
+        "S7",
+        "S8"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 52,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 9,
+      "title": "Measuring Earnings",
+      "startPage": 241,
+      "readMode": "Close",
+      "weekAssigned": 5,
+      "relatedLecturesLabel": "S8, S9",
+      "relatedLectureIds": [
+        "S8",
+        "S9"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "Close because cleaned-up earnings feed the cash flows, even though it builds on accounting.",
+      "estimatedPages": 28,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 10,
+      "title": "From Earnings To Cash Flows",
+      "startPage": 269,
+      "readMode": "Close",
+      "weekAssigned": 5,
+      "relatedLecturesLabel": "S9",
+      "relatedLectureIds": [
+        "S9"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 26,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 11,
+      "title": "Estimating Growth",
+      "startPage": 295,
+      "readMode": "Close",
+      "weekAssigned": 6,
+      "relatedLecturesLabel": "S10, S11",
+      "relatedLectureIds": [
+        "S10",
+        "S11"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 46,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 12,
+      "title": "Closure in Valuation: Estimating Terminal Value",
+      "startPage": 341,
+      "readMode": "Close",
+      "weekAssigned": 7,
+      "relatedLecturesLabel": "S11",
+      "relatedLectureIds": [
+        "S11"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 22,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 13,
+      "title": "Narrative and Numbers: Story to Value",
+      "startPage": 363,
+      "readMode": "Normal",
+      "weekAssigned": 7,
+      "relatedLecturesLabel": "S13, S14",
+      "relatedLectureIds": [
+        "S13",
+        "S14"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "Judgment call: useful for the running model, but not named in the spine list.",
+      "estimatedPages": 24,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 14,
+      "title": "Equity Intrinsic Value Models",
+      "startPage": 387,
+      "readMode": "Close",
+      "weekAssigned": 8,
+      "relatedLecturesLabel": "S11",
+      "relatedLectureIds": [
+        "S11"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "Dividend discount and FCFE models.",
+      "estimatedPages": 50,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 15,
+      "title": "Firm Valuation: Cost of Capital and Adjusted Present Value Approaches",
+      "startPage": 437,
+      "readMode": "Close",
+      "weekAssigned": 9,
+      "relatedLecturesLabel": "S11",
+      "relatedLectureIds": [
+        "S11"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "FCFF, cost of capital, APV, sum of the parts.",
+      "estimatedPages": 44,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 16,
+      "title": "Estimating Equity Value per Share",
+      "startPage": 481,
+      "readMode": "Close",
+      "weekAssigned": 9,
+      "relatedLecturesLabel": "S12, S13",
+      "relatedLectureIds": [
+        "S12",
+        "S13"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "Cash, cross holdings, debt and stock-based compensation adjustments.",
+      "estimatedPages": 34,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 17,
+      "title": "Fundamental Principles of Relative Valuation",
+      "startPage": 515,
+      "readMode": "Normal",
+      "weekAssigned": 10,
+      "relatedLecturesLabel": "S17",
+      "relatedLectureIds": [
+        "S17"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 18,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 18,
+      "title": "Earnings Multiples",
+      "startPage": 533,
+      "readMode": "Normal",
+      "weekAssigned": 10,
+      "relatedLecturesLabel": "S17, S18, S19",
+      "relatedLectureIds": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 48,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 19,
+      "title": "Book Value Multiples",
+      "startPage": 581,
+      "readMode": "Normal",
+      "weekAssigned": 11,
+      "relatedLecturesLabel": "S19",
+      "relatedLectureIds": [
+        "S19"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 32,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 20,
+      "title": "Revenue Multiples and Sector-Specific Multiples",
+      "startPage": 613,
+      "readMode": "Normal",
+      "weekAssigned": 11,
+      "relatedLecturesLabel": "S19, S20",
+      "relatedLectureIds": [
+        "S19",
+        "S20"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": 44,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 21,
+      "title": "Valuing Financial Service Firms",
+      "startPage": 657,
+      "readMode": "Skim",
+      "weekAssigned": 13,
+      "relatedLecturesLabel": "S16",
+      "relatedLectureIds": [
+        "S16"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 38,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 22,
+      "title": "Valuing Money-Losing Firms",
+      "startPage": 695,
+      "readMode": "Skim",
+      "weekAssigned": 13,
+      "relatedLecturesLabel": "S15, S16",
+      "relatedLectureIds": [
+        "S15",
+        "S16"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 38,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 23,
+      "title": "Valuing Young or Start-Up Firms",
+      "startPage": 733,
+      "readMode": "Skim",
+      "weekAssigned": 13,
+      "relatedLecturesLabel": "S15",
+      "relatedLectureIds": [
+        "S15"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 24,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 24,
+      "title": "Valuing Private Firms",
+      "startPage": 757,
+      "readMode": "Skim",
+      "weekAssigned": 14,
+      "relatedLecturesLabel": "S20, S21, S22",
+      "relatedLectureIds": [
+        "S20",
+        "S21",
+        "S22"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "Judgment call: not named in the skim list; treated as a special case.",
+      "estimatedPages": 38,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 25,
+      "title": "Acquisitions and Takeovers",
+      "startPage": 795,
+      "readMode": "Skim",
+      "weekAssigned": 14,
+      "relatedLecturesLabel": "S24, S25",
+      "relatedLectureIds": [
+        "S24",
+        "S25"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "Judgment call: not named in the skim list.",
+      "estimatedPages": 42,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 26,
+      "title": "Valuing Real Estate",
+      "startPage": 837,
+      "readMode": "Skim",
+      "weekAssigned": 15,
+      "relatedLecturesLabel": "None",
+      "relatedLectureIds": [],
+      "revisitLater": true,
+      "workbookNotes": "No matching session in the MBA course.",
+      "estimatedPages": 30,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 27,
+      "title": "Valuing Other Assets",
+      "startPage": 867,
+      "readMode": "Skim",
+      "weekAssigned": 15,
+      "relatedLecturesLabel": "None",
+      "relatedLectureIds": [],
+      "revisitLater": true,
+      "workbookNotes": "No matching session in the MBA course.",
+      "estimatedPages": 40,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 28,
+      "title": "The Option to Delay and Valuation Implications",
+      "startPage": 907,
+      "readMode": "Skim",
+      "weekAssigned": 16,
+      "relatedLecturesLabel": "S23",
+      "relatedLectureIds": [
+        "S23"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "Judgment call on the lecture: Session 23 covers patents and natural resource reserves as options.",
+      "estimatedPages": 28,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 29,
+      "title": "The Options to Expand and to Abandon: Valuation Implications",
+      "startPage": 935,
+      "readMode": "Skim",
+      "weekAssigned": 16,
+      "relatedLecturesLabel": "S23, S24",
+      "relatedLectureIds": [
+        "S23",
+        "S24"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 24,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 30,
+      "title": "Valuing Equity in Distressed Firms",
+      "startPage": 959,
+      "readMode": "Skim",
+      "weekAssigned": 16,
+      "relatedLecturesLabel": "S16, S24",
+      "relatedLectureIds": [
+        "S16",
+        "S24"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "",
+      "estimatedPages": 18,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 31,
+      "title": "Value Enhancement: A Discounted Cash Flow Valuation Framework",
+      "startPage": 977,
+      "readMode": "Normal",
+      "weekAssigned": 17,
+      "relatedLecturesLabel": "S25",
+      "relatedLectureIds": [
+        "S25"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "Judgment call: DCF-based, so a normal read rather than a skim.",
+      "estimatedPages": 30,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 32,
+      "title": "Value Enhancement: Economic Value Added, Cash Flow Return on Investment, and Other Tools",
+      "startPage": 1007,
+      "readMode": "Skim",
+      "weekAssigned": 17,
+      "relatedLecturesLabel": "S25",
+      "relatedLectureIds": [
+        "S25"
+      ],
+      "revisitLater": true,
+      "workbookNotes": "Judgment call: Session 25 covers value enhancement generally; EVA is not named on the session outline.",
+      "estimatedPages": 26,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 33,
+      "title": "Probabilistic Approaches in Valuation: Scenario Analysis, Decision Trees, and Simulations",
+      "startPage": 1033,
+      "readMode": "Normal",
+      "weekAssigned": 17,
+      "relatedLecturesLabel": "None",
+      "relatedLectureIds": [],
+      "revisitLater": false,
+      "workbookNotes": "Judgment call: useful for the running model. No matching session in the MBA course.",
+      "estimatedPages": 32,
+      "pageCountIsEstimate": true
+    },
+    {
+      "chapterNumber": 34,
+      "title": "Overview and Conclusion",
+      "startPage": 1065,
+      "readMode": "Normal",
+      "weekAssigned": 17,
+      "relatedLecturesLabel": "S26",
+      "relatedLectureIds": [
+        "S26"
+      ],
+      "revisitLater": false,
+      "workbookNotes": "",
+      "estimatedPages": null,
+      "pageCountIsEstimate": true
+    }
+  ],
+  "lectures": [
+    {
+      "id": "S1",
+      "kind": "session",
+      "sessionNumber": 1,
+      "date": "2025-01-27",
+      "title": "Session 1: Class themes, structure and sequence",
+      "topicsCovered": "Introduction to class; valuation priors and preconceptions",
+      "url": "https://youtu.be/eIcyARH3FiM",
+      "mapsToChapters": [
+        1
+      ],
+      "weeksAssignedInLectureSheet": [
+        1
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 1,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S2",
+      "kind": "session",
+      "sessionNumber": 2,
+      "date": "2025-01-29",
+      "title": "Session 2: The Bermuda Triangle of Valuation",
+      "topicsCovered": "Valuation project and grading; the Bermuda Triangle of valuation; intrinsic valuation, relative valuation and real options: the big picture",
+      "url": "https://youtu.be/KGXjL13owBk",
+      "mapsToChapters": [
+        1,
+        2
+      ],
+      "weeksAssignedInLectureSheet": [
+        1
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 1,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 12,
+          "purpose": "Real options overview",
+          "isReview": true
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S3",
+      "kind": "session",
+      "sessionNumber": 3,
+      "date": "2025-02-03",
+      "title": "Session 3: Valuation Introduction (completed) and Cashflow Consistency",
+      "topicsCovered": "Relative valuation and real options big picture (continued); cash flow consistency",
+      "url": "https://youtu.be/Hf4niCYe1R8",
+      "mapsToChapters": [
+        2
+      ],
+      "weeksAssignedInLectureSheet": [
+        1
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 1,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 12,
+          "purpose": "Real options overview",
+          "isReview": true
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S4",
+      "kind": "session",
+      "sessionNumber": 4,
+      "date": "2025-02-05",
+      "title": "Session 4: DCF Big Picture and First Steps in Riskfree Rates",
+      "topicsCovered": "DCF big picture; risk, what matters and what does not; the risk free rate: inflation, estimation, differences across currencies",
+      "url": "https://youtu.be/oFz94rZbc4c",
+      "mapsToChapters": [
+        4,
+        7
+      ],
+      "weeksAssignedInLectureSheet": [
+        2,
+        3
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 2,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 3,
+          "purpose": "Review",
+          "isReview": true
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S5",
+      "kind": "session",
+      "sessionNumber": 5,
+      "date": "2025-02-10",
+      "title": "Session 5: Closure on Riskfree Rates & Equity Risk Premiums",
+      "topicsCovered": "Closure on risk free rates; equity risk premiums: drivers, historical premiums, country risk premiums",
+      "url": "https://youtu.be/1wyr2R471Dc",
+      "mapsToChapters": [
+        7
+      ],
+      "weeksAssignedInLectureSheet": [
+        3
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 3,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S6",
+      "kind": "session",
+      "sessionNumber": 6,
+      "date": "2025-02-12",
+      "title": "Session 6: Company Exposure to Country Risk + Implied Equity Risk Premiums",
+      "topicsCovered": "Implied ERP: measures and analysis; company exposure to country risk",
+      "url": "https://youtu.be/ouNEMzzNQEo",
+      "mapsToChapters": [
+        7
+      ],
+      "weeksAssignedInLectureSheet": [
+        3
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 3,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "The course page labels the YouTube link for this session with a Box file link and dates it 2/12/24. Link here is the Session 6 video from the course playlist; date taken as 2/12/25.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S7",
+      "kind": "session",
+      "sessionNumber": 7,
+      "date": "2025-02-19",
+      "title": "Session 7: Measuring Relative Risk - Betas and Alternatives",
+      "topicsCovered": "First steps on betas; measuring relative risk (betas and alternatives); bottom up betas",
+      "url": "https://youtu.be/FT7ZfG6Abzg",
+      "mapsToChapters": [
+        4,
+        8
+      ],
+      "weeksAssignedInLectureSheet": [
+        2,
+        4
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 4,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S8",
+      "kind": "session",
+      "sessionNumber": 8,
+      "date": "2025-02-24",
+      "title": "Session 8: Closure on Cost of Capital + First steps on cash flows",
+      "topicsCovered": "Cost of debt and cost of capital; big picture on cash flows; cash flows and earnings, updating earnings",
+      "url": "https://youtu.be/MtsRSkV4HUg",
+      "mapsToChapters": [
+        8,
+        9
+      ],
+      "weeksAssignedInLectureSheet": [
+        4,
+        5
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 4,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 5,
+          "purpose": "Review",
+          "isReview": true
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S9",
+      "kind": "session",
+      "sessionNumber": 9,
+      "date": "2025-02-26",
+      "title": "Session 9: Digging Deeper into Cash Flows",
+      "topicsCovered": "FCFF continued: capitalizing R&D, normalizing earnings, tax rates, cap ex, working capital; free cash flow to equity",
+      "url": "https://youtu.be/EOwEdlva1Rc",
+      "mapsToChapters": [
+        9,
+        10
+      ],
+      "weeksAssignedInLectureSheet": [
+        5
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 5,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S10",
+      "kind": "session",
+      "sessionNumber": 10,
+      "date": "2025-03-03",
+      "title": "Session 10: Estimating Growth",
+      "topicsCovered": "Historical growth; analyst estimates of growth; fundamental growth rates, efficiency growth (session shortened by Quiz 1)",
+      "url": "https://youtu.be/BH66ZpTVTdg",
+      "mapsToChapters": [
+        11
+      ],
+      "weeksAssignedInLectureSheet": [
+        6
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 6,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S11",
+      "kind": "session",
+      "sessionNumber": 11,
+      "date": "2025-03-05",
+      "title": "Session 11: More on Growth and Terminal Value",
+      "topicsCovered": "More on growth; terminal value; customizing DCF models",
+      "url": "https://youtu.be/so6vCWKCiXE",
+      "mapsToChapters": [
+        11,
+        12,
+        14,
+        15
+      ],
+      "weeksAssignedInLectureSheet": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 6,
+          "purpose": "Growth part",
+          "isReview": false
+        },
+        {
+          "weekNumber": 7,
+          "purpose": "Terminal value part",
+          "isReview": false
+        },
+        {
+          "weekNumber": 8,
+          "purpose": "Customizing DCF models",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S12",
+      "kind": "session",
+      "sessionNumber": 12,
+      "date": "2025-03-10",
+      "title": "Session 12: Loose Ends in Valuation",
+      "topicsCovered": "Loose ends: cash, cross holdings, other assets, complexity, debt",
+      "url": "https://youtu.be/JOJWcEs0uWw",
+      "mapsToChapters": [
+        16
+      ],
+      "weeksAssignedInLectureSheet": [
+        9
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 9,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S13",
+      "kind": "session",
+      "sessionNumber": 13,
+      "date": "2025-03-12",
+      "title": "Session 13: Stock-based Compensation and Stories in Valuation",
+      "topicsCovered": "Stock-based compensation; stories and numbers: steps, tying story to valuation inputs, checking the story",
+      "url": "https://youtu.be/nmPDxY7Q3lk",
+      "mapsToChapters": [
+        13,
+        16
+      ],
+      "weeksAssignedInLectureSheet": [
+        7,
+        9
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 7,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 9,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S14",
+      "kind": "session",
+      "sessionNumber": 14,
+      "date": "2025-03-17",
+      "title": "Session 14: Closure on stories and numbers and fist valuations!",
+      "topicsCovered": "More on story telling; story breaks, changes and shifts; valuation training wheels; valuing in a crisis; valuing the market",
+      "url": "https://youtu.be/WEgelyAqeeA",
+      "mapsToChapters": [
+        13
+      ],
+      "weeksAssignedInLectureSheet": [
+        7
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 7,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S15",
+      "kind": "session",
+      "sessionNumber": 15,
+      "date": "2025-03-19",
+      "title": "Session 15: Valuations across the life cycle",
+      "topicsCovered": "The dark side of valuation: young companies, mature companies in transition, companies in decline",
+      "url": "https://youtu.be/oBLZ-tPH9X0",
+      "mapsToChapters": [
+        22,
+        23
+      ],
+      "weeksAssignedInLectureSheet": [
+        13
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 13,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S16",
+      "kind": "session",
+      "sessionNumber": 16,
+      "date": "2025-03-31",
+      "title": "Session 16: Closure on Intrinsic Value",
+      "topicsCovered": "Declining and distressed companies; financial service companies; commodity companies; closing up intrinsic value",
+      "url": "https://youtu.be/knln8-Ni9OA",
+      "mapsToChapters": [
+        21,
+        22,
+        30
+      ],
+      "weeksAssignedInLectureSheet": [
+        13,
+        16
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 13,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S17",
+      "kind": "session",
+      "sessionNumber": 17,
+      "date": "2025-04-02",
+      "title": "Session 17: Pricing 101",
+      "topicsCovered": "Commodity companies (continued); deconstructing a multiple; consistency and uniformity tests; analytical tests",
+      "url": "https://youtu.be/ldTsmcTNJE8",
+      "mapsToChapters": [
+        17,
+        18
+      ],
+      "weeksAssignedInLectureSheet": [
+        10
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 10,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S18",
+      "kind": "session",
+      "sessionNumber": 18,
+      "date": "2025-04-07",
+      "title": "Session 18: Tariff Talk and Market PE ratios",
+      "topicsCovered": "The tariff effect on markets; market PE ratios (session includes Quiz 2)",
+      "url": "https://youtu.be/QAivDIaMVk4",
+      "mapsToChapters": [
+        18
+      ],
+      "weeksAssignedInLectureSheet": [
+        10
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 10,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S19",
+      "kind": "session",
+      "sessionNumber": 19,
+      "date": "2025-04-09",
+      "title": "Session 21 (UG) and Session 19 (MBA): Pricing Analytics and Peer Groups",
+      "topicsCovered": "EBITDA, book value and revenue multiples; peer group choice; controlling for differences with story and statistics. Page note: the MBA recording had a projector problem, so the linked video is the undergrad session with roughly the same material.",
+      "url": "https://youtu.be/rjqwM6ZTpA0",
+      "mapsToChapters": [
+        18,
+        19,
+        20
+      ],
+      "weeksAssignedInLectureSheet": [
+        10,
+        11
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 11,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "Undergrad recording, per the course page note about the MBA projector problem.",
+      "isUndergradRecording": true,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S20",
+      "kind": "session",
+      "sessionNumber": 20,
+      "date": "2025-04-14",
+      "title": "Session 20: Pricing Closure and Asset-based Valuation/Pricing",
+      "topicsCovered": "Closure on pricing; asset based valuation; private companies, private to private",
+      "url": "https://youtu.be/oSSRcLhum1s",
+      "mapsToChapters": [
+        20,
+        24
+      ],
+      "weeksAssignedInLectureSheet": [
+        11,
+        14
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 11,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 14,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S21",
+      "kind": "session",
+      "sessionNumber": 21,
+      "date": "2025-04-16",
+      "title": "Session 21: Valuing Privately owned businesses (not publicly listed)",
+      "topicsCovered": "Private companies: private to public, private to IPO, VC to IPO",
+      "url": "https://youtu.be/T0DcUKaNgzY",
+      "mapsToChapters": [
+        24
+      ],
+      "weeksAssignedInLectureSheet": [
+        14
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 14,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S22",
+      "kind": "session",
+      "sessionNumber": 22,
+      "date": "2025-04-21",
+      "title": "Session 22: Closure on IPOs and Introduction to Real Options",
+      "topicsCovered": "The allure of real options; the options test; option pricing models, the binomial model (session includes Quiz 3)",
+      "url": "https://youtu.be/77fpOozQl-s",
+      "mapsToChapters": [
+        5,
+        24
+      ],
+      "weeksAssignedInLectureSheet": [
+        12,
+        14
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 12,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S23",
+      "kind": "session",
+      "sessionNumber": 23,
+      "date": "2025-04-23",
+      "title": "Session 23: Patents and Natural Resources as Options",
+      "topicsCovered": "Black Scholes and modifications; valuing patents; undeveloped natural resource reserves; the option to expand",
+      "url": "https://youtu.be/brwQ8urELjg",
+      "mapsToChapters": [
+        5,
+        28,
+        29
+      ],
+      "weeksAssignedInLectureSheet": [
+        12,
+        16
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 16,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S24",
+      "kind": "session",
+      "sessionNumber": 24,
+      "date": "2025-04-28",
+      "title": "Session 24: Distressed Equity as an Option and Acquisition Valuation",
+      "topicsCovered": "Distressed equity as an option; closing thoughts on option pricing; the seven deadly sins in acquisition valuation",
+      "url": "https://youtu.be/7oUgHVSn5Y0",
+      "mapsToChapters": [
+        25,
+        29,
+        30
+      ],
+      "weeksAssignedInLectureSheet": [
+        14,
+        16
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 14,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 16,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S25",
+      "kind": "session",
+      "sessionNumber": 25,
+      "date": "2025-04-30",
+      "title": "Session 25: Acquisition Closure + Value Enhancement",
+      "topicsCovered": "Valuing synergy; pathways to success with acquisitions; value enhancement: value versus price, pathways to increasing value, the value of control",
+      "url": "https://youtu.be/fU7vcy0dv_w",
+      "mapsToChapters": [
+        25,
+        31,
+        32
+      ],
+      "weeksAssignedInLectureSheet": [
+        14,
+        17
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 14,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        },
+        {
+          "weekNumber": 17,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "S26",
+      "kind": "session",
+      "sessionNumber": 26,
+      "date": "2025-05-05",
+      "title": "Session 26: The End Game",
+      "topicsCovered": "Project summaries; expected value of control; closing thoughts",
+      "url": "https://youtu.be/dRBc9uFgD_A",
+      "mapsToChapters": [
+        34
+      ],
+      "weeksAssignedInLectureSheet": [
+        17
+      ],
+      "scheduleVisits": [
+        {
+          "weekNumber": 17,
+          "purpose": "Primary assigned viewing",
+          "isReview": false
+        }
+      ],
+      "notes": "The playlist also carries a second Session 26 upload (https://youtu.be/V6-suY_Ur4w, 'Closing Thoughts'). Link here is the one on the course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": "https://youtu.be/V6-suY_Ur4w",
+      "alternateLabel": "Closing Thoughts (second Session 26 playlist upload)"
+    },
+    {
+      "id": "Tools #1",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "Reading a 10K",
+      "topicsCovered": "Optional Valuation Tools Webcast: Reading a 10K",
+      "url": "https://youtu.be/UzUJzdn7c2w",
+      "mapsToChapters": [
+        3
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "Tools #8",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "Estimating accounting returns (ROE, ROIC)",
+      "topicsCovered": "Optional Valuation Tools Webcast: Estimating accounting returns (ROE, ROIC)",
+      "url": "https://youtu.be/An2SduBDYQE",
+      "mapsToChapters": [
+        9,
+        11
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "Tools #9",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "Checking terminal value",
+      "topicsCovered": "Optional Valuation Tools Webcast: Checking terminal value",
+      "url": "https://youtu.be/JW-S4BVSZV0",
+      "mapsToChapters": [
+        12
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "Tools #10",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "Dealing with employee options",
+      "topicsCovered": "Optional Valuation Tools Webcast: Dealing with employee options",
+      "url": "https://youtu.be/-sGw4oLPTsM",
+      "mapsToChapters": [
+        16
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "Tools #11",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "EV, firm value and equity value",
+      "topicsCovered": "Optional Valuation Tools Webcast: EV, firm value and equity value",
+      "url": "https://youtu.be/hARFCjXQ-G0",
+      "mapsToChapters": [
+        16,
+        17
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    },
+    {
+      "id": "Tools #14",
+      "kind": "tools",
+      "sessionNumber": null,
+      "date": null,
+      "title": "Valuing distressed equity as an option",
+      "topicsCovered": "Optional Valuation Tools Webcast: Valuing distressed equity as an option",
+      "url": "https://youtu.be/H_MCn5J0jfg",
+      "mapsToChapters": [
+        30
+      ],
+      "weeksAssignedInLectureSheet": [],
+      "scheduleVisits": [],
+      "notes": "Optional tools webcast listed on the Spring 2025 course page.",
+      "isUndergradRecording": false,
+      "alternateUrl": null,
+      "alternateLabel": null
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "name": "MBA Valuation webcasts, Spring 2025",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcasteqspr25.htm",
+      "description": "Session list, recordings, lecture note packets, post-class tests and tools webcasts. Source for the Lectures sheet.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "assigned-course",
+      "isPrimaryCourse": true,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "res-2",
+      "name": "YouTube playlist, Valuation MBA Spring 2025",
+      "url": "https://www.youtube.com/playlist?list=PLUkh9m2BorqkgpNyRpP-NL3BS4yvFabXk",
+      "description": "All 26 sessions in order.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "assigned-course",
+      "isPrimaryCourse": true,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "res-3",
+      "name": "MBA Valuation webcasts, Spring 2027",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcasteqspr27.htm",
+      "description": "His next full run, listed as starting Jan 25, 2027. Page exists but sessions are not recorded yet. Can be swapped in once posted.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "reference-course",
+      "isPrimaryCourse": false,
+      "isReferenceYear": true,
+      "relevantWeeks": []
+    },
+    {
+      "id": "res-4",
+      "name": "Valuation class home page",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/equity.html",
+      "description": "Syllabus, lecture notes, past quizzes and exams, project.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "course-hub",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "res-5",
+      "name": "Regular class list",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/regularclass.htm",
+      "description": "Index of his current and archived classes.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "reference-course",
+      "isPrimaryCourse": false,
+      "isReferenceYear": true,
+      "relevantWeeks": []
+    },
+    {
+      "id": "res-6",
+      "name": "Spreadsheets",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/spreadsh.htm",
+      "description": "Free valuation spreadsheets, including the ginzu models.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        17
+      ]
+    },
+    {
+      "id": "res-7",
+      "name": "Spreadsheets: 'right model' chooser",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/model.xls",
+      "description": "He suggests starting here if unsure which ginzu model fits.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "res-8",
+      "name": "Spreadsheets: simple FCFF ginzu",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/fcffsimpleginzu.xlsx",
+      "description": "Good template to check your own FCFF model against.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        5,
+        6,
+        7,
+        9,
+        17
+      ]
+    },
+    {
+      "id": "res-9",
+      "name": "Spreadsheets: FCFF ginzu",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/fcffginzu.xlsx",
+      "description": "Full FCFF ginzu model.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        5,
+        6,
+        7,
+        9,
+        17
+      ]
+    },
+    {
+      "id": "res-10",
+      "name": "Spreadsheets: FCFE ginzu",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/fcfeginzu.xls",
+      "description": "FCFE ginzu model.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "res-11",
+      "name": "Spreadsheets: cost of capital (wacc calc)",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/wacccalc.xls",
+      "description": "Discount rate calculator.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        3,
+        4,
+        9
+      ]
+    },
+    {
+      "id": "res-12",
+      "name": "Spreadsheets: synthetic rating and cost of debt",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/ratings.xls",
+      "description": "Cost of debt from interest coverage.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        4
+      ]
+    },
+    {
+      "id": "res-13",
+      "name": "Spreadsheets: bottom up beta",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/levbeta.xls",
+      "description": "Lever and unlever betas.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "spreadsheet",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        4
+      ]
+    },
+    {
+      "id": "res-14",
+      "name": "Datasets",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html",
+      "description": "Industry betas, ERP, country risk, margins, returns, growth and multiples. Updated each January.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "dataset",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "res-15",
+      "name": "Wiley: Investment Valuation, 4th edition",
+      "url": "https://www.wiley.com/en-ie/shop/general-finance-investments/investment-valuation-tools-and-techniques-for-determining-the-value-of-any-asset-4th-edition-p-9781394254606",
+      "description": "Publisher page with the full 4th edition table of contents.",
+      "checkedDate": "Dec 13, 2026",
+      "role": "publisher",
+      "isPrimaryCourse": false,
+      "isReferenceYear": false,
+      "relevantWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ]
+}
