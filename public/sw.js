@@ -1,9 +1,18 @@
-const CACHE_NAME = 'valuation-studio-offline-v1';
+const CACHE_NAME = 'valuation-studio-offline-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg']).catch(() => undefined)
+      cache
+        .addAll([
+          './',
+          './index.html',
+          './manifest.webmanifest',
+          './apple-touch-icon.png',
+          './icon-192.png',
+          './icon.svg',
+        ])
+        .catch(() => undefined)
     )
   );
   self.skipWaiting();

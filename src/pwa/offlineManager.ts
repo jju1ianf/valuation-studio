@@ -1,6 +1,6 @@
 import type { OfflinePackStatus } from '../types';
 
-const CACHE_NAME = 'valuation-studio-offline-v1';
+const CACHE_NAME = 'valuation-studio-offline-v2';
 
 export async function registerServiceWorker(): Promise<ServiceWorkerRegistration | null> {
   if (!('serviceWorker' in navigator)) return null;
@@ -18,6 +18,8 @@ export function collectAppAssetUrls(): string[] {
   urls.add(base);
   urls.add(new URL('./index.html', base).href);
   urls.add(new URL('./manifest.webmanifest', base).href);
+  urls.add(new URL('./apple-touch-icon.png', base).href);
+  urls.add(new URL('./icon-192.png', base).href);
   urls.add(new URL('./icon.svg', base).href);
 
   document.querySelectorAll('script[src]').forEach((el) => {
